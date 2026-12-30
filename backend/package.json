@@ -1,0 +1,23 @@
+{
+  "name": "motor-health-backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "verify:atlas": "node verify-atlas.js",
+    "verify:system": "node verify-system.js",
+    "test:serial": "node --test test/serialReader.test.js test/hardwareFreshness.test.js",
+    "capture:hardware-reference": "node scripts/capture-hardware-reference.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "helmet": "latest",
+    "mongoose": "latest",
+    "morgan": "latest",
+    "serialport": "^13.0.0"
+  }
+}

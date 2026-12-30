@@ -1,0 +1,6 @@
+calibration_unit,quantile,threshold,heldout_recordings,heldout_windows,holdout_window_exceedance_percent,note
+heldout_stage_I_window_score,0.95,0.5278965064186012,33,99,5.05050505050505,empirical reference-tail sensitivity; windows overlap within recording
+heldout_stage_I_window_score,0.975,0.5454285080776312,33,99,3.0303030303030303,empirical reference-tail sensitivity; windows overlap within recording
+heldout_stage_I_window_score,0.99,0.5668771537994756,33,99,1.0101010101010102,empirical reference-tail sensitivity; windows overlap within recording
+heldout_stage_I_recording_median_score,0.9,0.4826799921059611,33,99,12.121212121212121,empirical recording-level reference tail; recording medians aggregate overlapping windows
+heldout_stage_I_recording_median_score,0.95,0.5107014124718938,33,99,6.0606060606060606,empirical recording-level reference tail; recording medians aggregate overlapping windows

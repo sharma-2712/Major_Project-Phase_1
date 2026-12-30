@@ -1,0 +1,3 @@
+feature_a,feature_b,pearson_r,absolute_r,removed_from_model,decision
+current_maximum,current_crest_factor,0.9994917687204413,0.9994917687204413,True,current_maximum removed; current_crest_factor retained
+voltage_standard_deviation,voltage_kurtosis,-0.9061359353410312,0.9061359353410312,False,retained for distinct amplitude/shape interpretation

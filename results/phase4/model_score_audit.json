@@ -1,0 +1,32 @@
+{
+  "model_path": "models\\isolation_forest.joblib",
+  "model_sha256": "7bdcdb9de8065bf87e9ad508b49e9a85dd2ce7f450941e5467ab33eae04f1862",
+  "n_estimators": 1000,
+  "n_features_in": 23,
+  "contamination": "auto",
+  "model_offset": -0.5,
+  "scikit_learn_version": "1.10.0",
+  "stored_score_samples_verified_against_saved_model": true,
+  "score_function": "IsolationForest.score_samples(X)",
+  "anomaly_score_function": "-IsolationForest.score_samples(X)",
+  "direction": "higher anomaly_score means more abnormal under this fitted reference model",
+  "phase3_thresholds": {
+    "q95": 0.5278965064186012,
+    "q975": 0.5454285080776312,
+    "q99": 0.5668771537994756
+  },
+  "recording_median_thresholds": {
+    "q95": 0.5107014124718938,
+    "q975": 0.5437475950083304,
+    "q99": 0.5460528472176572
+  },
+  "stage_I_fit_recordings": 128,
+  "stage_I_calibration_holdout_recordings": 33,
+  "scored_recordings": 377,
+  "scored_windows": 1131,
+  "windows_per_recording": [
+    3
+  ],
+  "maximum_recording_median_aggregation_delta_vs_phase3": 0.0,
+  "warning_levels_are_provisional_and_not_health_labels": true
+}

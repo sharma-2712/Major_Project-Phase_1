@@ -1,0 +1,52 @@
+{
+  "feature_columns": [
+    "vibration_mean",
+    "vibration_standard_deviation",
+    "vibration_minimum",
+    "vibration_maximum",
+    "vibration_skewness",
+    "vibration_kurtosis",
+    "vibration_crest_factor",
+    "vibration_dominant_frequency_hz",
+    "vibration_spectral_centroid_hz",
+    "current_mean",
+    "current_standard_deviation",
+    "current_minimum",
+    "current_skewness",
+    "current_kurtosis",
+    "current_crest_factor",
+    "current_dominant_frequency_hz",
+    "current_spectral_centroid_hz",
+    "voltage_mean",
+    "voltage_standard_deviation",
+    "voltage_minimum",
+    "voltage_maximum",
+    "voltage_skewness",
+    "voltage_kurtosis"
+  ],
+  "excluded_redundant_columns": {
+    "vibration_rms": "algebraically determined by mean and population standard deviation",
+    "vibration_peak_to_peak": "exactly maximum minus minimum; extrema are retained",
+    "vibration_spectral_energy": "Parseval equivalent of variance for the demeaned window; standard deviation is retained",
+    "current_rms": "algebraically determined by mean and population standard deviation",
+    "current_peak_to_peak": "exactly maximum minus minimum; extrema are retained",
+    "current_spectral_energy": "Parseval equivalent of variance for the demeaned window; standard deviation is retained",
+    "voltage_rms": "algebraically determined by mean and population standard deviation",
+    "voltage_peak_to_peak": "exactly maximum minus minimum; extrema are retained",
+    "current_maximum": "near-duplicate with current_crest_factor in Stage I training (Pearson r=0.9995); crest factor retained as normalized impulsiveness and current_minimum retained"
+  },
+  "metadata_columns_not_used_as_model_features": [
+    "recording_id",
+    "file_path",
+    "stage_id",
+    "timestamp",
+    "label_status",
+    "window_index",
+    "window_start_sample",
+    "window_end_sample_exclusive",
+    "window_start_seconds"
+  ],
+  "candidate_numeric_feature_count": 32,
+  "selected_feature_count": 23,
+  "feature_selection_rule": "Exclude exact peak_to_peak-from-extrema columns, RMS derived from mean/std, and Parseval spectral energy equivalent to variance; keep other signal features."
+}
